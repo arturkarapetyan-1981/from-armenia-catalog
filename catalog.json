@@ -4716,7 +4716,8 @@
   {
     "id": 109,
     "base_name": "Драже \"Салют\" 90 г",
-    "image_path": "/assets/ch108.webp",
+    "image_path": "https://grandcandy.am/product_images/63d7513993e9d/salyut-draje-grandcandy.webp",
+    "favorite": true,
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
