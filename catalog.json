@@ -1845,6 +1845,7 @@
     "id": 48,
     "base_name": "Шоколадные конфеты в коробке \"Золотой слиток\"",
     "image_path": "/assets/ch47.webp",
+    "favorite": true,
     "unit": "коробка",
     "category_slug": "assorted-chocolate",
     "names_by_locale": {
