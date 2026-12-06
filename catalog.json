@@ -5649,6 +5649,42 @@
     }
   },
   {
+    "id": 135,
+    "base_name": "Рахат-лукум с фисташками",
+    "image_path": "https://www.zgruzie.cz/wp-content/uploads/2026/11/Rahat-Lokum-pistacio.webp",
+    "favorite": true,
+    "unit": "шт",
+    "category_slug": "rahat-lokoum-and-fruit-jelly",
+    "names_by_locale": {
+      "en": "Rahat-lokum with pistachios",
+      "el": "Λουκούμι με φιστίκια Αιγίνης",
+      "ru": "Рахат-лукум с фисташками",
+      "hy": "Ռահաթ-լոխում պիստակով"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": ["Classic vanilla rahat-lokum with pistachios."],
+        "shelfLife": "9 months",
+        "weightGrams": 250
+      },
+      "el": {
+        "description": ["Κλασικό λουκούμι βανίλιας με φιστίκια Αιγίνης."],
+        "shelfLife": "9 μήνες",
+        "weightGrams": 250
+      },
+      "ru": {
+        "description": ["Классический ванильный рахат-лукум с фисташками."],
+        "shelfLife": "9 месяцев",
+        "weightGrams": 250
+      },
+      "hy": {
+        "description": ["Դասական վանիլային ռահաթ-լոխում՝ պիստակով։"],
+        "shelfLife": "9 ամիս",
+        "weightGrams": 250
+      }
+    }
+  },
+  {
     "id": 10000,
     "base_name": "Cigaronne King Size Black",
     "image_path": "https://be.cigaronne.com/uploads/KS_black_mob_cc98f5b9b6.png",
