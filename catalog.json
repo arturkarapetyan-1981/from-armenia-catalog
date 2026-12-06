@@ -1620,7 +1620,7 @@
   {
     "id": 127,
     "base_name": "Шоколадные конфеты \"Джуниор\"",
-    "image_path": "/assets/junior-60g-grandcandy.webp",
+    "image_path": "https://grandcandy.am/product_images/63c65a843ff9f/junior-60g-grand-candy.webp",
     "favorite": true,
     "price": "€2.36",
     "wholesale_price": "€1.89",
