@@ -1140,6 +1140,7 @@
     "id": 29,
     "base_name": "Шоколадные конфеты \"Наири\"с сухофруктом чернослива",
     "image_path": "/assets/ch29.webp",
+    "favorite": true,
     "unit": "шт",
     "category_slug": null,
     "names_by_locale": {
