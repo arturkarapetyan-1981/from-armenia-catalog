@@ -5898,6 +5898,42 @@
     }
   },
   {
+    "id": 142,
+    "base_name": "Драже с арахисом «Зайчик» 150 г",
+    "image_path": "https://grandcandy.am/product_images/631f23df4924b/napastak-draje-150g-grandcandy.webp",
+    "favorite": true,
+    "unit": "шт",
+    "category_slug": "dragee",
+    "names_by_locale": {
+      "en": "Peanut dragee “Rabbit” 150 g",
+      "el": "Κουφέτο αραχίδας «Κουνελάκι» 150 g",
+      "ru": "Драже с арахисом «Зайчик» 150 г",
+      "hy": "Գետնանուշով դրաժե «Նապաստակիկ» 150 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": ["Packed dragee with salted whole peanuts, coated with milk glaze."],
+        "shelfLife": "12 months",
+        "weightGrams": 150
+      },
+      "el": {
+        "description": ["Συσκευασμένα κουφέτα με ολόκληρα αλατισμένα φιστίκια και επικάλυψη γάλακτος."],
+        "shelfLife": "12 μήνες",
+        "weightGrams": 150
+      },
+      "ru": {
+        "description": ["Фасованное драже с целым солёным арахисом, покрытое молочной глазурью."],
+        "shelfLife": "12 месяцев",
+        "weightGrams": 150
+      },
+      "hy": {
+        "description": ["Փաթեթավորված դրաժե՝ ամբողջական աղած գետնանուշով, պատված կաթնային ջնարակով։"],
+        "shelfLife": "12 ամիս",
+        "weightGrams": 150
+      }
+    }
+  },
+  {
     "id": 10000,
     "base_name": "Cigaronne King Size Black",
     "image_path": "https://be.cigaronne.com/uploads/KS_black_mob_cc98f5b9b6.png",
