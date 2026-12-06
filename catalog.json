@@ -5688,7 +5688,6 @@
     "id": 136,
     "base_name": "Шоколадная плитка \"Тёмный шоколад 70%\"",
     "image_path": "https://grandcandy.am/product_images/631f23df4924b/dary-shokolade-salik-70-90-g-grand-candy.webp",
-    "favorite": true,
     "unit": "шт",
     "category_slug": "chocolate-bars",
     "names_by_locale": {
@@ -5724,7 +5723,6 @@
     "id": 137,
     "base_name": "Шоколадная плитка \"Горький шоколад 80%\"",
     "image_path": "https://grandcandy.am/product_images/631f23df4924b/dary-shokolade-salik-80-90-g-grand-candy.webp",
-    "favorite": true,
     "unit": "шт",
     "category_slug": "chocolate-bars",
     "names_by_locale": {
