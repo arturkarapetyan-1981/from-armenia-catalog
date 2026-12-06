@@ -4257,7 +4257,7 @@
   },
   {
     "id": 101,
-    "base_name": "Молочные драже \"Paw Patrol\"",
+    "base_name": "Молочные драже \"Paw Patrol\" 50 г",
     "image_path": "/assets/ch100.webp",
     "favorite": true,
     "price": "€0.99",
@@ -4265,10 +4265,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Milk bites \"Paw Patrol\"",
-      "el": "Μπουκίτσες γάλακτος \"Paw Patrol\"",
-      "ru": "Молочные драже \"Paw Patrol\"",
-      "hy": "Կաթնային դրաժե \"Paw Patrol\""
+      "en": "Milk bites \"Paw Patrol\" 50 g",
+      "el": "Μπουκίτσες γάλακτος \"Paw Patrol\" 50 g",
+      "ru": "Молочные драже \"Paw Patrol\" 50 г",
+      "hy": "Կաթնային դրաժե \"Paw Patrol\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4303,7 +4303,7 @@
   },
   {
     "id": 102,
-    "base_name": "Драже с фундуком \"Paw Patrol\"",
+    "base_name": "Драже с фундуком \"Paw Patrol\" 50 г",
     "image_path": "/assets/ch101.webp",
     "favorite": true,
     "price": "€0.99",
@@ -4311,10 +4311,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Hazelnut bites \"Paw Patrol\"",
-      "el": "Μπουκίτσες φουντουκιού \"Paw Patrol\"",
-      "ru": "Драже с фундуком \"Paw Patrol\"",
-      "hy": "Պնդուկով դրաժե \"Paw Patrol\""
+      "en": "Hazelnut bites \"Paw Patrol\" 50 g",
+      "el": "Μπουκίτσες φουντουκιού \"Paw Patrol\" 50 g",
+      "ru": "Драже с фундуком \"Paw Patrol\" 50 г",
+      "hy": "Պնդուկով դրաժե \"Paw Patrol\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4349,7 +4349,7 @@
   },
   {
     "id": 103,
-    "base_name": "Драже с арахисом \"Paw Patrol\"",
+    "base_name": "Драже с арахисом \"Paw Patrol\" 50 г",
     "image_path": "/assets/ch102.webp",
     "favorite": true,
     "price": "€0.99",
@@ -4357,10 +4357,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Peanut bites \"Paw Patrol\"",
-      "el": "Μπουκίτσες αραχίδας \"Paw Patrol\"",
-      "ru": "Драже с арахисом \"Paw Patrol\"",
-      "hy": "Գետնանուշով դրաժե \"Paw Patrol\""
+      "en": "Peanut bites \"Paw Patrol\" 50 g",
+      "el": "Μπουκίτσες αραχίδας \"Paw Patrol\" 50 g",
+      "ru": "Драже с арахисом \"Paw Patrol\" 50 г",
+      "hy": "Գետնանուշով դրաժե \"Paw Patrol\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4441,7 +4441,7 @@
   },
   {
     "id": 105,
-    "base_name": "Шоколадное драже \"Медвежонок\"",
+    "base_name": "Шоколадное драже \"Медвежонок\" 50 г",
     "image_path": "/assets/ch104.webp",
     "favorite": true,
     "price": "€0.99",
@@ -4449,10 +4449,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Chocolate dragee \"Bear\"",
-      "el": "Σοκολατένιο κουφέτο \"Αρκούδα\"",
-      "ru": "Шоколадное драже \"Медвежонок\"",
-      "hy": "Շոկոլադե դրաժե \"Արջուկ\""
+      "en": "Chocolate dragee \"Bear\" 50 g",
+      "el": "Σοκολατένιο κουφέτο \"Αρκούδα\" 50 g",
+      "ru": "Шоколадное драже \"Медвежонок\" 50 г",
+      "hy": "Շոկոլադե դրաժե \"Արջուկ\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4487,7 +4487,7 @@
   },
   {
     "id": 106,
-    "base_name": "Драже с фундуком \"Белочка\"",
+    "base_name": "Драже с фундуком \"Белочка\" 50 г",
     "image_path": "/assets/ch105.webp",
     "favorite": true,
     "price": "€0.99",
@@ -4495,10 +4495,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Hazelnut dragee \"Squirrel\"",
-      "el": "Κουφέτο φουντουκιού \"Σκιουράκι\"",
-      "ru": "Драже с фундуком \"Белочка\"",
-      "hy": "Պնդուկով դրաժե \"Սկյուռիկ\""
+      "en": "Hazelnut dragee \"Squirrel\" 50 g",
+      "el": "Κουφέτο φουντουκιού \"Σκιουράκι\" 50 g",
+      "ru": "Драже с фундуком \"Белочка\" 50 г",
+      "hy": "Պնդուկով դրաժե \"Սկյուռիկ\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4533,7 +4533,7 @@
   },
   {
     "id": 107,
-    "base_name": "Драже с арахисом \"Зайчик\"",
+    "base_name": "Драже с арахисом \"Зайчик\" 50 г",
     "image_path": "/assets/ch106.webp",
     "favorite": true,
     "price": "€0.99",
@@ -4541,10 +4541,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Peanut dragee \"Rabbit\"",
-      "el": "Κουφέτο αραχίδας \"Κουνελάκι\"",
-      "ru": "Драже с арахисом \"Зайчик\"",
-      "hy": "Գետնանուշով դրաժե \"Նապաստակիկ\""
+      "en": "Peanut dragee \"Rabbit\" 50 g",
+      "el": "Κουφέτο αραχίδας \"Κουνελάκι\" 50 g",
+      "ru": "Драже с арахисом \"Зайчик\" 50 г",
+      "hy": "Գետնանուշով դրաժե \"Նապաստակիկ\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4579,7 +4579,7 @@
   },
   {
     "id": 108,
-    "base_name": "Сливочное драже \"Коровка\"",
+    "base_name": "Сливочное драже \"Коровка\" 50 г",
     "image_path": "/assets/ch107.webp",
     "favorite": true,
     "price": "€0.99",
@@ -4587,10 +4587,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Cream dragee \"Cow\"",
-      "el": "Κουφέτο κρέμας \"Αγελάδα\"",
-      "ru": "Сливочное драже \"Коровка\"",
-      "hy": "Կրեմային դրաժե \"Կովիկ\""
+      "en": "Cream dragee \"Cow\" 50 g",
+      "el": "Κουφέτο κρέμας \"Αγελάδα\" 50 g",
+      "ru": "Сливочное драже \"Коровка\" 50 г",
+      "hy": "Կրեմային դրաժե \"Կովիկ\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4625,17 +4625,17 @@
   },
   {
     "id": 125,
-    "base_name": "Сливочное драже \"Снеговик\"",
+    "base_name": "Сливочное драже \"Снеговик\" 50 г",
     "image_path": "/assets/snegovikweb.webp",
     "price": "€0.99",
     "wholesale_price": "€0.70",
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Cream dragee \"Snowman\"",
-      "el": "Κουφέτο κρέμας \"Χιονάνθρωπος\"",
-      "ru": "Сливочное драже \"Снеговик\"",
-      "hy": "Կրեմային դրաժե \"Ձնեմարդ\""
+      "en": "Cream dragee \"Snowman\" 50 g",
+      "el": "Κουφέτο κρέμας \"Χιονάνθρωπος\" 50 g",
+      "ru": "Сливочное драже \"Снеговик\" 50 г",
+      "hy": "Կրեմային դրաժե \"Ձնեմարդ\" 50 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4670,17 +4670,17 @@
   },
   {
     "id": 126,
-    "base_name": "Шоколадное драже \"Санта-Клаус\"",
+    "base_name": "Шоколадное драже \"Санта-Клаус\" 80 г",
     "image_path": "/assets/santa-claus.webp",
     "price": "€2.36",
     "wholesale_price": "€1.89",
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Chocolate dragee \"Santa Claus\"",
-      "el": "Σοκολατένιο κουφέτο \"Σάντα Κλάους\"",
-      "ru": "Шоколадное драже \"Санта-Клаус\"",
-      "hy": "Շոկոլադե դրաժե \"Ձմեռ պապ\""
+      "en": "Chocolate dragee \"Santa Claus\" 80 g",
+      "el": "Σοκολατένιο κουφέτο \"Σάντα Κλάους\" 80 g",
+      "ru": "Шоколадное драже \"Санта-Клаус\" 80 г",
+      "hy": "Շոկոլադե դրաժե \"Ձմեռ պապ\" 80 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4715,15 +4715,15 @@
   },
   {
     "id": 109,
-    "base_name": "Драже \"Салют\"",
+    "base_name": "Драже \"Салют\" 90 г",
     "image_path": "/assets/ch108.webp",
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Dragee \"Salute\"",
-      "el": "Κουφέτα \"Σαλούτ\"",
-      "ru": "Драже \"Салют\"",
-      "hy": "Դրաժե \"Սալյուտ\""
+      "en": "Dragee \"Salute\" 90 g",
+      "el": "Κουφέτα \"Σαλούτ\" 90 g",
+      "ru": "Драже \"Салют\" 90 г",
+      "hy": "Դրաժե \"Սալյուտ\" 90 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4758,15 +4758,15 @@
   },
   {
     "id": 110,
-    "base_name": "Драже в шоколаде \"Коллекция\"",
+    "base_name": "Драже в шоколаде \"Коллекция\" 570 г",
     "image_path": "/assets/ch109.webp",
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Dragee in chocolate \"Collection\"",
-      "el": "Κουφέτα σε σοκολάτα \"Συλλογή\"",
-      "ru": "Драже в шоколаде \"Коллекция\"",
-      "hy": "Շոկոլադապատ դրաժե \"Հավաքածու\""
+      "en": "Dragee in chocolate \"Collection\" 570 g",
+      "el": "Κουφέτα σε σοκολάτα \"Συλλογή\" 570 g",
+      "ru": "Драже в шоколаде \"Коллекция\" 570 г",
+      "hy": "Շոկոլադապատ դրաժե \"Հավաքածու\" 570 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4801,15 +4801,15 @@
   },
   {
     "id": 111,
-    "base_name": "Миндаль в шоколаде",
+    "base_name": "Миндаль в шоколаде 200 г",
     "image_path": "/assets/ch110.webp",
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Dragee in chocolate \"Almond\"",
-      "el": "Αμύγδαλο σε σοκολάτα",
-      "ru": "Миндаль в шоколаде",
-      "hy": "Նուշ շոկոլադի մեջ"
+      "en": "Dragee in chocolate \"Almond\" 200 g",
+      "el": "Αμύγδαλο σε σοκολάτα 200 g",
+      "ru": "Миндаль в шоколаде 200 г",
+      "hy": "Նուշ շոկոլադի մեջ 200 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4844,15 +4844,15 @@
   },
   {
     "id": 112,
-    "base_name": "Арахис в шоколаде",
+    "base_name": "Арахис в шоколаде 200 г",
     "image_path": "/assets/ch111.webp",
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Dragee in chocolate \"Peanut\"",
-      "el": "Αράπικο φιστίκι σε σοκολάτα",
-      "ru": "Арахис в шоколаде",
-      "hy": "Գետնանուշ շոկոլադի մեջ"
+      "en": "Dragee in chocolate \"Peanut\" 200 g",
+      "el": "Αράπικο φιστίκι σε σοκολάτα 200 g",
+      "ru": "Арахис в шоколаде 200 г",
+      "hy": "Գետնանուշ շոկոլադի մեջ 200 գ"
     },
     "details_by_locale": {
       "en": {
@@ -4887,15 +4887,15 @@
   },
   {
     "id": 113,
-    "base_name": "Фундук в шоколаде",
+    "base_name": "Фундук в шоколаде 180 г",
     "image_path": "/assets/ch112.webp",
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Dragee in chocolate \"Hazelnut\"",
-      "el": "Φουντούκι σε σοκολάτα",
-      "ru": "Фундук в шоколаде",
-      "hy": "Պնդուկ շոկոլադի մեջ"
+      "en": "Dragee in chocolate \"Hazelnut\" 180 g",
+      "el": "Φουντούκι σε σοκολάτα 180 g",
+      "ru": "Фундук в шоколаде 180 г",
+      "hy": "Պնդուկ շոկոլադի մեջ 180 գ"
     },
     "details_by_locale": {
       "en": {
