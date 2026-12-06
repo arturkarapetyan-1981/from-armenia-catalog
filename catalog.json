@@ -4395,7 +4395,7 @@
   },
   {
     "id": 104,
-    "base_name": "Молочное драже \"Panda\"",
+    "base_name": "Молочное драже \"Panda\" 50 г",
     "image_path": "/assets/ch103.jpg",
     "favorite": true,
     "price": "€0.99",
@@ -4403,10 +4403,10 @@
     "unit": "шт",
     "category_slug": "dragee",
     "names_by_locale": {
-      "en": "Milk dragee \"Panda\"",
-      "el": "Μπουκίτσες γάλακτος \"Panda\"",
-      "ru": "Молочное драже \"Panda\"",
-      "hy": "Կաթնային դրաժե \"Panda\""
+      "en": "Milk dragee \"Panda\" 50 g",
+      "el": "Μπουκίτσες γάλακτος \"Panda\" 50 g",
+      "ru": "Молочное драже \"Panda\" 50 г",
+      "hy": "Կաթնային դրաժե \"Panda\" 50 գ"
     },
     "details_by_locale": {
       "en": {
