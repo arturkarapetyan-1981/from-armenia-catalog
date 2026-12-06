@@ -5754,6 +5754,42 @@
     }
   },
   {
+    "id": 138,
+    "base_name": "Молочное драже «Панда» 150 г",
+    "image_path": "https://grandcandy.am/product_images/631f23df4924b/panda-draje-150g-grandcandy.webp",
+    "favorite": true,
+    "unit": "шт",
+    "category_slug": "dragee",
+    "names_by_locale": {
+      "en": "Milk dragee “Panda” 150 g",
+      "el": "Κουφέτα γάλακτος «Πάντα» 150 g",
+      "ru": "Молочное драже «Панда» 150 г",
+      "hy": "Կաթնային դրաժե «Պանդա» 150 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": ["Packed dragee with milk glaze."],
+        "shelfLife": "12 months",
+        "weightGrams": 150
+      },
+      "el": {
+        "description": ["Συσκευασμένα κουφέτα με επικάλυψη γάλακτος."],
+        "shelfLife": "12 μήνες",
+        "weightGrams": 150
+      },
+      "ru": {
+        "description": ["Фасованное драже с молочной глазурью."],
+        "shelfLife": "12 месяцев",
+        "weightGrams": 150
+      },
+      "hy": {
+        "description": ["Փաթեթավորված դրաժե՝ կաթնային ջնարակով։"],
+        "shelfLife": "12 ամիս",
+        "weightGrams": 150
+      }
+    }
+  },
+  {
     "id": 10000,
     "base_name": "Cigaronne King Size Black",
     "image_path": "https://be.cigaronne.com/uploads/KS_black_mob_cc98f5b9b6.png",
