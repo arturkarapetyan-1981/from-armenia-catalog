@@ -1759,6 +1759,7 @@
     "id": 46,
     "base_name": "Молочные шоколадные конфеты \"Кофейные зёрна\"",
     "image_path": "/assets/ch45.webp",
+    "favorite": true,
     "unit": "шт",
     "category_slug": "assorted-chocolate",
     "names_by_locale": {
