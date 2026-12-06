@@ -5664,22 +5664,22 @@
     "details_by_locale": {
       "en": {
         "description": ["Classic vanilla rahat-lokum with pistachios."],
-        "shelfLife": "9 months",
+        "shelfLife": "12 months",
         "weightGrams": 250
       },
       "el": {
         "description": ["Κλασικό λουκούμι βανίλιας με φιστίκια Αιγίνης."],
-        "shelfLife": "9 μήνες",
+        "shelfLife": "12 μήνες",
         "weightGrams": 250
       },
       "ru": {
         "description": ["Классический ванильный рахат-лукум с фисташками."],
-        "shelfLife": "9 месяцев",
+        "shelfLife": "12 месяцев",
         "weightGrams": 250
       },
       "hy": {
         "description": ["Դասական վանիլային ռահաթ-լոխում՝ պիստակով։"],
-        "shelfLife": "9 ամիս",
+        "shelfLife": "12 ամիս",
         "weightGrams": 250
       }
     }
