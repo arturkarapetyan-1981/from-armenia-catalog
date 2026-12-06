@@ -3876,7 +3876,7 @@
         "description": [
           "Chocolate bars with cream filling, covered with milk glaze."
         ],
-        "shelfLife": "6 months",
+        "shelfLife": "12 months",
         "weightGrams": 50,
         "piecesPerPack": 4
       },
@@ -3884,7 +3884,7 @@
         "description": [
           "Πλάκες σοκολάτας με γέμιση κρέμας, καλυμμένες με γλάσο γάλακτος."
         ],
-        "shelfLife": "6 μήνες",
+        "shelfLife": "12 μήνες",
         "weightGrams": 50,
         "piecesPerPack": 4
       },
@@ -3892,7 +3892,7 @@
         "description": [
           "Шоколадные плитки с кремовой начинкой, покрытые молочной глазурью."
         ],
-        "shelfLife": "6 месяцев",
+        "shelfLife": "12 месяцев",
         "weightGrams": 50,
         "piecesPerPack": 4
       },
@@ -3900,7 +3900,7 @@
         "description": [
           "Շոկոլադե սալիկներ՝ կրեմային միջուկով, պատված կաթնային ջնարակով։"
         ],
-        "shelfLife": "6 ամիս",
+        "shelfLife": "12 ամիս",
         "weightGrams": 50,
         "piecesPerPack": 4
       }
@@ -3926,7 +3926,7 @@
         "description": [
           "Chocolate bars with cream filling, covered with milk glaze."
         ],
-        "shelfLife": "6 months",
+        "shelfLife": "12 months",
         "weightGrams": 100,
         "piecesPerPack": 8
       },
@@ -3934,7 +3934,7 @@
         "description": [
           "Πλάκες σοκολάτας με γέμιση κρέμας, καλυμμένες με γλάσο γάλακτος."
         ],
-        "shelfLife": "6 μήνες",
+        "shelfLife": "12 μήνες",
         "weightGrams": 100,
         "piecesPerPack": 8
       },
@@ -3942,7 +3942,7 @@
         "description": [
           "Шоколадные плитки с кремовой начинкой, покрытые молочной глазурью."
         ],
-        "shelfLife": "6 месяцев",
+        "shelfLife": "12 месяцев",
         "weightGrams": 100,
         "piecesPerPack": 8
       },
@@ -3950,7 +3950,7 @@
         "description": [
           "Շոկոլադե սալիկներ՝ կրեմային միջուկով, պատված կաթնային ջնարակով։"
         ],
-        "shelfLife": "6 ամիս",
+        "shelfLife": "12 ամիս",
         "weightGrams": 100,
         "piecesPerPack": 8
       }
