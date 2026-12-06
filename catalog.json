@@ -1802,6 +1802,7 @@
     "id": 47,
     "base_name": "Тёмные шоколадные конфеты \"Кофейные зёрна\"",
     "image_path": "/assets/ch46.webp",
+    "favorite": true,
     "unit": "шт",
     "category_slug": "assorted-chocolate",
     "names_by_locale": {
