@@ -5862,6 +5862,42 @@
     }
   },
   {
+    "id": 141,
+    "base_name": "Драже с фундуком «Белочка» 150 г",
+    "image_path": "https://grandcandy.am/product_images/631f23df4924b/skyurik-draje-150g-grandcandy.webp",
+    "favorite": true,
+    "unit": "шт",
+    "category_slug": "dragee",
+    "names_by_locale": {
+      "en": "Hazelnut dragee “Squirrel” 150 g",
+      "el": "Κουφέτο φουντουκιού «Σκιουράκι» 150 g",
+      "ru": "Драже с фундуком «Белочка» 150 г",
+      "hy": "Պնդուկով դրաժե «Սկյուռիկ» 150 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": ["Packed dragee with ground hazelnuts and milk glaze."],
+        "shelfLife": "12 months",
+        "weightGrams": 150
+      },
+      "el": {
+        "description": ["Συσκευασμένα κουφέτα με αλεσμένα φουντούκια και επικάλυψη γάλακτος."],
+        "shelfLife": "12 μήνες",
+        "weightGrams": 150
+      },
+      "ru": {
+        "description": ["Фасованное драже с измельчённым фундуком и молочной глазурью."],
+        "shelfLife": "12 месяцев",
+        "weightGrams": 150
+      },
+      "hy": {
+        "description": ["Փաթեթավորված դրաժե՝ աղացած պնդուկով և կաթնային ջնարակով։"],
+        "shelfLife": "12 ամիս",
+        "weightGrams": 150
+      }
+    }
+  },
+  {
     "id": 10000,
     "base_name": "Cigaronne King Size Black",
     "image_path": "https://be.cigaronne.com/uploads/KS_black_mob_cc98f5b9b6.png",
