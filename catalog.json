@@ -5790,6 +5790,42 @@
     }
   },
   {
+    "id": 139,
+    "base_name": "Сливочное драже «Коровка» 150 г",
+    "image_path": "https://grandcandy.am/product_images/631f23df4924b/kovik-draje-grandcandy.webp",
+    "favorite": true,
+    "unit": "шт",
+    "category_slug": "dragee",
+    "names_by_locale": {
+      "en": "Cream dragee “Cow” 150 g",
+      "el": "Κουφέτο κρέμας «Αγελάδα» 150 g",
+      "ru": "Сливочное драже «Коровка» 150 г",
+      "hy": "Կրեմային դրաժե «Կովիկ» 150 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": ["Packed dragee with white glaze, coated with a sugar layer."],
+        "shelfLife": "12 months",
+        "weightGrams": 150
+      },
+      "el": {
+        "description": ["Συσκευασμένα κουφέτα με λευκή επικάλυψη και στρώση ζάχαρης."],
+        "shelfLife": "12 μήνες",
+        "weightGrams": 150
+      },
+      "ru": {
+        "description": ["Фасованное драже в белой глазури, покрытое слоем сахара."],
+        "shelfLife": "12 месяцев",
+        "weightGrams": 150
+      },
+      "hy": {
+        "description": ["Փաթեթավորված դրաժե՝ սպիտակ ջնարակով և շաքարի շերտով։"],
+        "shelfLife": "12 ամիս",
+        "weightGrams": 150
+      }
+    }
+  },
+  {
     "id": 10000,
     "base_name": "Cigaronne King Size Black",
     "image_path": "https://be.cigaronne.com/uploads/KS_black_mob_cc98f5b9b6.png",
