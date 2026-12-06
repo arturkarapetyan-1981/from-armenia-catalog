@@ -5685,6 +5685,42 @@
     }
   },
   {
+    "id": 136,
+    "base_name": "Шоколадная плитка \"Тёмный шоколад 70%\"",
+    "image_path": "https://grandcandy.am/product_images/631f23df4924b/dary-shokolade-salik-70-90-g-grand-candy.webp",
+    "favorite": true,
+    "unit": "шт",
+    "category_slug": "chocolate-bars",
+    "names_by_locale": {
+      "en": "Chocolate bar \"Dark chocolate 70%\"",
+      "el": "Πλάκα μαύρης σοκολάτας 70%",
+      "ru": "Шоколадная плитка \"Тёмный шоколад 70%\"",
+      "hy": "«Դառը շոկոլադ 70%» շոկոլադե սալիկ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": ["Dark chocolate bar with at least 70% cocoa products."],
+        "shelfLife": "12 months",
+        "weightGrams": 90
+      },
+      "el": {
+        "description": ["Πλάκα μαύρης σοκολάτας με τουλάχιστον 70% προϊόντα κακάο."],
+        "shelfLife": "12 μήνες",
+        "weightGrams": 90
+      },
+      "ru": {
+        "description": ["Плитка тёмного шоколада с содержанием какао-продуктов не менее 70%."],
+        "shelfLife": "12 месяцев",
+        "weightGrams": 90
+      },
+      "hy": {
+        "description": ["Դառը շոկոլադե սալիկ՝ առնվազն 70% կակաոյի արտադրանքների պարունակությամբ։"],
+        "shelfLife": "12 ամիս",
+        "weightGrams": 90
+      }
+    }
+  },
+  {
     "id": 10000,
     "base_name": "Cigaronne King Size Black",
     "image_path": "https://be.cigaronne.com/uploads/KS_black_mob_cc98f5b9b6.png",
