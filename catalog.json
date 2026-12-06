@@ -1859,7 +1859,7 @@
         "description": [
           "Packed chocolates with chocolate filling."
         ],
-        "shelfLife": "6 months",
+        "shelfLife": "12 months",
         "weightGrams": 210,
         "piecesPerPack": 20
       },
@@ -1867,7 +1867,7 @@
         "description": [
           "Συσκευασμένα σοκολατάκια με γέμιση σοκολάτας."
         ],
-        "shelfLife": "6 μήνες",
+        "shelfLife": "12 μήνες",
         "weightGrams": 210,
         "piecesPerPack": 20
       },
@@ -1875,7 +1875,7 @@
         "description": [
           "Фасованные шоколадные конфеты с шоколадной начинкой."
         ],
-        "shelfLife": "6 месяцев",
+        "shelfLife": "12 месяцев",
         "weightGrams": 210,
         "piecesPerPack": 20
       },
@@ -1883,7 +1883,7 @@
         "description": [
           "Փաթեթավորված շոկոլադե կոնֆետներ՝ շոկոլադե միջուկով։"
         ],
-        "shelfLife": "6 ամիս",
+        "shelfLife": "12 ամիս",
         "weightGrams": 210,
         "piecesPerPack": 20
       }
