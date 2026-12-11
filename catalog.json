@@ -7327,5 +7327,195 @@
       "nicotineMg": "0.8",
       "carbonMonoxideMg": "7"
     }
+  },
+  {
+    "id": 10037,
+    "base_name": "Նրբաբլիթ հավի մսով «Բեկոն» 400 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161960.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Chicken-filled crêpes “Bacon” 400 g",
+      "el": "Κρέπες με κοτόπουλο «Μπέικον» 400 γρ.",
+      "ru": "Блинчики с курицей «Бекон» 400 г",
+      "hy": "Նրբաբլիթ հավի մսով «Բեկոն» 400 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 400 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 400 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 400 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 400 }
+    }
+  },
+  {
+    "id": 10038,
+    "base_name": "Կոտլետներ կիևյան «Բեկոն» 480 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183464.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Kyiv-style cutlets “Bacon” 480 g",
+      "el": "Κοτολέτες Κιέβου «Μπέικον» 480 γρ.",
+      "ru": "Котлеты по-киевски «Бекон» 480 г",
+      "hy": "Կոտլետներ կիևյան «Բեկոն» 480 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 480 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 480 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 480 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 480 }
+    }
+  },
+  {
+    "id": 10039,
+    "base_name": "Պելմեններ «Բեկոն» 450 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048821.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Pelmeni “Bacon” 450 g",
+      "el": "Πελμένι «Μπέικον» 450 γρ.",
+      "ru": "Пельмени «Бекон» 450 г",
+      "hy": "Պելմեններ «Բեկոն» 450 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
+    }
+  },
+  {
+    "id": 10040,
+    "base_name": "Նրբաբլիթ տավարի մսով «Բեկոն» 400 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161961.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Beef-filled crêpes “Bacon” 400 g",
+      "el": "Κρέπες με μοσχάρι «Μπέικον» 400 γρ.",
+      "ru": "Блинчики с говядиной «Бекон» 400 г",
+      "hy": "Նրբաբլիթ տավարի մսով «Բեկոն» 400 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 400 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 400 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 400 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 400 }
+    }
+  },
+  {
+    "id": 10041,
+    "base_name": "Կորդոն բլյու «Բեկոն» 450 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142823.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Cordon bleu “Bacon” 450 g",
+      "el": "Κορντόν μπλε «Μπέικον» 450 γρ.",
+      "ru": "Кордон блю «Бекон» 450 г",
+      "hy": "Կորդոն բլյու «Բեկոն» 450 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
+    }
+  },
+  {
+    "id": 10045,
+    "base_name": "Ջերկի տավարի տերիյակիով «Բեկոն» 40 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144740.png",
+    "unit": "шт",
+    "category_slug": "bacon-smoked-meat-products",
+    "names_by_locale": {
+      "en": "Beef jerky with teriyaki “Bacon” 40 g",
+      "el": "Μοσχαρίσιο τζέρκι με τεριγιάκι «Μπέικον» 40 γρ.",
+      "ru": "Говяжьи джерки с терияки «Бекон» 40 г",
+      "hy": "Ջերկի տավարի տերիյակիով «Բեկոն» 40 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 40 }
+    }
+  },
+  {
+    "id": 10046,
+    "base_name": "Ջերկի տավարի կծու «Բեկոն» 40 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144742.png",
+    "unit": "шт",
+    "category_slug": "bacon-smoked-meat-products",
+    "names_by_locale": {
+      "en": "Spicy beef jerky “Bacon” 40 g",
+      "el": "Πικάντικο μοσχαρίσιο τζέρκι «Μπέικον» 40 γρ.",
+      "ru": "Острые говяжьи джерки «Бекон» 40 г",
+      "hy": "Ջերկի տավարի կծու «Բեկոն» 40 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 40 }
+    }
+  },
+  {
+    "id": 10047,
+    "base_name": "Ջերկի տավարի դասական «Բեկոն» 40 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144743.png",
+    "unit": "шт",
+    "category_slug": "bacon-smoked-meat-products",
+    "names_by_locale": {
+      "en": "Classic beef jerky “Bacon” 40 g",
+      "el": "Κλασικό μοσχαρίσιο τζέρκι «Μπέικον» 40 γρ.",
+      "ru": "Классические говяжьи джерки «Бекон» 40 г",
+      "hy": "Ջերկի տավարի դասական «Բեկոն» 40 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 40 }
+    }
+  },
+  {
+    "id": 10048,
+    "base_name": "Ջերկի խոզի դասական «Բեկոն» 40 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144744.png",
+    "unit": "шт",
+    "category_slug": "bacon-smoked-meat-products",
+    "names_by_locale": {
+      "en": "Classic pork jerky “Bacon” 40 g",
+      "el": "Κλασικό χοιρινό τζέρκι «Μπέικον» 40 γρ.",
+      "ru": "Классические свиные джерки «Бекон» 40 г",
+      "hy": "Ջերկի խոզի դասական «Բեկոն» 40 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 40 }
+    }
+  },
+  {
+    "id": 10049,
+    "base_name": "Ջերկի հավի դասական «Բեկոն» 40 գ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144745.png",
+    "unit": "шт",
+    "category_slug": "bacon-smoked-meat-products",
+    "names_by_locale": {
+      "en": "Classic chicken jerky “Bacon” 40 g",
+      "el": "Κλασικό τζέρκι κοτόπουλου «Μπέικον» 40 γρ.",
+      "ru": "Классические куриные джерки «Бекон» 40 г",
+      "hy": "Ջերկի հավի դասական «Բեկոն» 40 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 40 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 40 }
+    }
   }
 ]
