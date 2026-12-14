@@ -7328,6 +7328,7 @@
   {
     "id": 10037,
     "base_name": "Նրբաբլիթ հավի մսով «Բեկոն» 400 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161960.png",
     "unit": "шт",
     "category_slug": "bacon-ready-to-cook",
@@ -7347,6 +7348,7 @@
   {
     "id": 10038,
     "base_name": "Կոտլետներ կիևյան «Բեկոն» 480 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183464.png",
     "unit": "шт",
     "category_slug": "bacon-ready-to-cook",
@@ -7366,6 +7368,7 @@
   {
     "id": 10039,
     "base_name": "Պելմեններ «Բեկոն» 450 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1048821.png",
     "unit": "шт",
     "category_slug": "bacon-ready-to-cook",
@@ -7385,6 +7388,7 @@
   {
     "id": 10040,
     "base_name": "Նրբաբլիթ տավարի մսով «Բեկոն» 400 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1161961.png",
     "unit": "шт",
     "category_slug": "bacon-ready-to-cook",
@@ -7404,6 +7408,7 @@
   {
     "id": 10041,
     "base_name": "Կորդոն բլյու «Բեկոն» 450 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1142823.png",
     "unit": "шт",
     "category_slug": "bacon-ready-to-cook",
@@ -7423,6 +7428,7 @@
   {
     "id": 10045,
     "base_name": "Ջերկի տավարի տերիյակիով «Բեկոն» 40 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144740.png",
     "unit": "шт",
     "category_slug": "bacon-smoked-meat-products",
@@ -7442,6 +7448,7 @@
   {
     "id": 10046,
     "base_name": "Ջերկի տավարի կծու «Բեկոն» 40 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144742.png",
     "unit": "шт",
     "category_slug": "bacon-smoked-meat-products",
@@ -7461,6 +7468,7 @@
   {
     "id": 10047,
     "base_name": "Ջերկի տավարի դասական «Բեկոն» 40 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144743.png",
     "unit": "шт",
     "category_slug": "bacon-smoked-meat-products",
@@ -7480,6 +7488,7 @@
   {
     "id": 10048,
     "base_name": "Ջերկի խոզի դասական «Բեկոն» 40 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144744.png",
     "unit": "шт",
     "category_slug": "bacon-smoked-meat-products",
@@ -7499,6 +7508,7 @@
   {
     "id": 10049,
     "base_name": "Ջերկի հավի դասական «Բեկոն» 40 գ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144745.png",
     "unit": "шт",
     "category_slug": "bacon-smoked-meat-products",
@@ -7518,6 +7528,7 @@
   {
     "id": 10050,
     "base_name": "Բաստուրմա ավանդական «Բեկոն» կգ",
+    "brand": "Bacon",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049356.png",
     "unit": "кг",
     "category_slug": "bacon-basturma-and-sujukh",
