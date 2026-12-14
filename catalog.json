@@ -7664,5 +7664,25 @@
       "ru": { "description": [], "shelfLife": "" },
       "hy": { "description": [], "shelfLife": "" }
     }
+  },
+  {
+    "id": 2466,
+    "base_name": "Սմբուկի խավիար «Արտֆուդ» 360գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053273.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Eggplant caviar “Artfood” 360 g",
+      "el": "Χαβιάρι μελιτζάνας «Αρτφουντ» 360 γρ.",
+      "ru": "Икра из баклажанов «Артфуд» 360 г",
+      "hy": "Սմբուկի խավիար «Արտֆուդ» 360գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 360 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 360 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 360 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 360 }
+    }
   }
 ]
