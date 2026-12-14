@@ -7764,5 +7764,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 375 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 375 }
     }
+  },
+  {
+    "id": 175851,
+    "base_name": "Մարինացված չերի լոլիկ «Արտֆուդ» 700գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169481.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Pickled cherry tomatoes “Artfood” 700 g",
+      "el": "Ντοματίνια τουρσί «Αρτφουντ» 700 γρ.",
+      "ru": "Маринованные помидоры черри «Артфуд» 700 г",
+      "hy": "Մարինացված չերի լոլիկ «Արտֆուդ» 700գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 700 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 700 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 700 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 700 }
+    }
   }
 ]
