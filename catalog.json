@@ -7744,5 +7744,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 650 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 650 }
     }
+  },
+  {
+    "id": 9697,
+    "base_name": "Պահածոյացված սիսեռ «Արտֆուդ» բնական, աղի 375գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1089236.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Natural salted canned chickpeas “Artfood” 375 g",
+      "el": "Ρεβίθια κονσέρβας φυσικά, αλατισμένα «Αρτφουντ» 375 γρ.",
+      "ru": "Нут консервированный натуральный, солёный «Артфуд» 375 г",
+      "hy": "Պահածոյացված սիսեռ «Արտֆուդ» բնական, աղի 375գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 375 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 375 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 375 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 375 }
+    }
   }
 ]
