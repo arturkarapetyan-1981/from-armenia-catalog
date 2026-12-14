@@ -7824,5 +7824,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 720 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 720 }
     }
+  },
+  {
+    "id": 175847,
+    "base_name": "Մարինացված վարունգ «Արտֆուդ» մանր, չիլի 3–6 սմ 350 գ",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1169477.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Pickled gherkins with chili, 3–6 cm “Artfood” 350 g",
+      "el": "Αγγουράκια τουρσί με τσίλι, 3–6 εκ. «Αρτφουντ» 350 γρ.",
+      "ru": "Маринованные корнишоны с чили, 3–6 см «Артфуд» 350 г",
+      "hy": "Մարինացված վարունգ «Արտֆուդ» մանր, չիլի 3–6 սմ 350 գ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 350 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 350 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 350 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 350 }
+    }
   }
 ]
