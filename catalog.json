@@ -7684,5 +7684,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 360 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 360 }
     }
+  },
+  {
+    "id": 23406,
+    "base_name": "Խորոված բանջարեղեն «Արտֆուդ» 960գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039071.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Grilled vegetables “Artfood” 960 g",
+      "el": "Ψητά λαχανικά «Αρτφουντ» 960 γρ.",
+      "ru": "Овощи гриль «Артфуд» 960 г",
+      "hy": "Խորոված բանջարեղեն «Արտֆուդ» 960գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 960 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 960 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 960 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 960 }
+    }
   }
 ]
