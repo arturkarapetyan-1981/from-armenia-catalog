@@ -7604,5 +7604,25 @@
       "ru": { "description": [], "shelfLife": "" },
       "hy": { "description": [], "shelfLife": "" }
     }
+  },
+  {
+    "id": 18209,
+    "base_name": "Աջիկա «Արտֆուդ» 520գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050555.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Adjika “Artfood” 520 g",
+      "el": "Ατζίκα «Αρτφουντ» 520 γρ.",
+      "ru": "Аджика «Артфуд» 520 г",
+      "hy": "Աջիկա «Արտֆուդ» 520գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 520 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 520 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 520 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 520 }
+    }
   }
 ]
