@@ -7724,5 +7724,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
     }
+  },
+  {
+    "id": 14206,
+    "base_name": "Մարինացված բամիա «Արտֆուդ» 650գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1051275.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Pickled okra “Artfood” 650 g",
+      "el": "Μπάμιες τουρσί «Αρτφουντ» 650 γρ.",
+      "ru": "Маринованная бамия «Артфуд» 650 г",
+      "hy": "Մարինացված բամիա «Արտֆուդ» 650գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 650 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 650 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 650 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 650 }
+    }
   }
 ]
