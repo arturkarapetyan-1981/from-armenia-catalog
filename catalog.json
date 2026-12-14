@@ -7704,5 +7704,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 960 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 960 }
     }
+  },
+  {
+    "id": 12146,
+    "base_name": "Իմամ բայալդի «Արտֆուդ» 450գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083956.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Imam bayildi “Artfood” 450 g",
+      "el": "Ιμάμ μπαϊλντί «Αρτφουντ» 450 γρ.",
+      "ru": "Имам баялды «Артфуд» 450 г",
+      "hy": "Իմամ բայալդի «Արտֆուդ» 450գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
+    }
   }
 ]
