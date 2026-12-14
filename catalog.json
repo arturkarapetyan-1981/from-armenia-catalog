@@ -7784,5 +7784,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 700 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 700 }
     }
+  },
+  {
+    "id": 1314,
+    "base_name": "Խաղողի տերև «Արտֆուդ» 640գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1054211.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Canned grape leaves “Artfood” 640 g",
+      "el": "Αμπελόφυλλα κονσέρβας «Αρτφουντ» 640 γρ.",
+      "ru": "Консервированные виноградные листья «Артфуд» 640 г",
+      "hy": "Խաղողի տերև «Արտֆուդ» 640գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 640 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 640 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 640 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 640 }
+    }
   }
 ]
