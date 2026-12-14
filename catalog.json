@@ -7884,5 +7884,25 @@
       "ru": { "description": [], "shelfLife": "" },
       "hy": { "description": [], "shelfLife": "" }
     }
+  },
+  {
+    "id": 5783,
+    "base_name": "Մարինացված շուշան «Արտֆուդ» 690գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053572.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Pickled shushan “Artfood” 690 g",
+      "el": "Σουσάν τουρσί «Αρτφουντ» 690 γρ.",
+      "ru": "Маринованный шушан «Артфуд» 690 г",
+      "hy": "Մարինացված շուշան «Արտֆուդ» 690գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 690 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 690 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 690 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 690 }
+    }
   }
 ]
