@@ -7644,5 +7644,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 460 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 460 }
     }
+  },
+  {
+    "id": 3644,
+    "base_name": "Ախորժակ «Արտֆուդ» 720մլ",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050638.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Akhorzhak “Artfood” 720 ml",
+      "el": "Αχορζάκ «Αρτφουντ» 720 ml",
+      "ru": "Ахоржак «Артфуд» 720 мл",
+      "hy": "Ախորժակ «Արտֆուդ» 720մլ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "" },
+      "el": { "description": [], "shelfLife": "" },
+      "ru": { "description": [], "shelfLife": "" },
+      "hy": { "description": [], "shelfLife": "" }
+    }
   }
 ]
