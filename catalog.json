@@ -7864,5 +7864,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 340 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 340 }
     }
+  },
+  {
+    "id": 4259,
+    "base_name": "Մարինացված սինդրիկ «Արտֆուդ» 720մլ",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049992.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Pickled sindrik “Artfood” 720 ml",
+      "el": "Σίντρικ τουρσί «Αρτφουντ» 720 ml",
+      "ru": "Маринованный синдрик «Артфуд» 720 мл",
+      "hy": "Մարինացված սինդրիկ «Արտֆուդ» 720մլ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "" },
+      "el": { "description": [], "shelfLife": "" },
+      "ru": { "description": [], "shelfLife": "" },
+      "hy": { "description": [], "shelfLife": "" }
+    }
   }
 ]
