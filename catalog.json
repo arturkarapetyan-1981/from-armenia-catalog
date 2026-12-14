@@ -7804,5 +7804,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 640 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 640 }
     }
+  },
+  {
+    "id": 4645,
+    "base_name": "Կանաչ ոլոռ «Արտֆուդ» ա/տ 720գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1044055.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Canned green peas “Artfood” 720 g",
+      "el": "Πράσινος αρακάς κονσέρβας «Αρτφουντ» 720 γρ.",
+      "ru": "Консервированный зелёный горошек «Артфуд» 720 г",
+      "hy": "Կանաչ ոլոռ «Արտֆուդ» ա/տ 720գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 720 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 720 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 720 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 720 }
+    }
   }
 ]
