@@ -7564,5 +7564,25 @@
       "ru": { "description": ["Сырокопчёная мясная колбаса из свежей говядины и специй."], "shelfLife": "" },
       "hy": { "description": ["Հում ապխտած մսային երշիկ, որը պատրաստվում է թարմ տավարի մսից և համեմունքներից:"], "shelfLife": "" }
     }
+  },
+  {
+    "id": 10052,
+    "base_name": "Շպիկ հունգարական «Բեկոն» կգ",
+    "brand": "Bacon",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1077742.png",
+    "unit": "кг",
+    "category_slug": "bacon-basturma-and-sujukh",
+    "names_by_locale": {
+      "en": "Hungarian spik “Bacon”",
+      "el": "Ουγγρικό σπικ «Μπέικον»",
+      "ru": "Шпик венгерский «Бекон»",
+      "hy": "Շպիկ հունգարական «Բեկոն» կգ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "" },
+      "el": { "description": [], "shelfLife": "" },
+      "ru": { "description": [], "shelfLife": "" },
+      "hy": { "description": [], "shelfLife": "" }
+    }
   }
 ]
