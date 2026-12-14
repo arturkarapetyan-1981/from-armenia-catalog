@@ -7514,5 +7514,24 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 40 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 40 }
     }
+  },
+  {
+    "id": 10050,
+    "base_name": "Բաստուրմա ավանդական «Բեկոն» կգ",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1049356.png",
+    "unit": "кг",
+    "category_slug": "bacon-basturma-and-sujukh",
+    "names_by_locale": {
+      "en": "Traditional basturma “Bacon”",
+      "el": "Παραδοσιακός παστουρμάς «Μπέικον»",
+      "ru": "Бастурма традиционная «Бекон»",
+      "hy": "Բաստուրմա ավանդական «Բեկոն» կգ"
+    },
+    "details_by_locale": {
+      "en": { "description": ["Traditional Armenian basturma: a cut of beef that is salt-cured, firmly pressed, coated in a layer of chaman, and then dried.", "Vacuum-packed."], "shelfLife": "" },
+      "el": { "description": ["Παραδοσιακός αρμενικός παστουρμάς: κομμάτι βοδινού κρέατος, παστωμένο, καλά πιεσμένο, καλυμμένο με στρώση τσαμάν και στη συνέχεια αποξηραμένο.", "Σε συσκευασία κενού."], "shelfLife": "" },
+      "ru": { "description": ["Традиционная армянская бастурма: кусок говядины, просоленный, хорошо спрессованный, покрытый слоем чамана и затем высушенный.", "В вакуумной упаковке."], "shelfLife": "" },
+      "hy": { "description": ["Հայկական ավանդական բաստուրմա: Բաստուրման իրենից ներկայացնում է աղով ներծծված, լավ սեղմված, չամանի շերտով պատված և հետո չորացրած տավարի մսի կտոր:", "Վակուումային փաթեթավորմամբ:"], "shelfLife": "" }
+    }
   }
 ]
