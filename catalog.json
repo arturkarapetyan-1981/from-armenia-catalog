@@ -7624,5 +7624,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 520 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 520 }
     }
+  },
+  {
+    "id": 1430,
+    "base_name": "Լեչո «Արտֆուդ» 460գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084828.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Lecho “Artfood” 460 g",
+      "el": "Λέτσο «Αρτφουντ» 460 γρ.",
+      "ru": "Лечо «Артфуд» 460 г",
+      "hy": "Լեչո «Արտֆուդ» 460գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 460 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 460 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 460 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 460 }
+    }
   }
 ]
