@@ -7584,5 +7584,25 @@
       "ru": { "description": [], "shelfLife": "" },
       "hy": { "description": [], "shelfLife": "" }
     }
+  },
+  {
+    "id": 10053,
+    "base_name": "Բաստուրմա Դվին «Բեկոն» կգ",
+    "brand": "Bacon",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1152258.png",
+    "unit": "кг",
+    "category_slug": "bacon-basturma-and-sujukh",
+    "names_by_locale": {
+      "en": "Dvin basturma “Bacon”",
+      "el": "Παστουρμάς Ντβιν «Μπέικον»",
+      "ru": "Бастурма «Двин» «Бекон»",
+      "hy": "Բաստուրմա Դվին «Բեկոն» կգ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "" },
+      "el": { "description": [], "shelfLife": "" },
+      "ru": { "description": [], "shelfLife": "" },
+      "hy": { "description": [], "shelfLife": "" }
+    }
   }
 ]
