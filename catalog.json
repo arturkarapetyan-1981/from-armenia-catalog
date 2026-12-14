@@ -7844,5 +7844,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 350 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 350 }
     }
+  },
+  {
+    "id": 128299,
+    "base_name": "Մարինացված հալապենյո «Արտֆուդ» կտրատած ա/տ 340գր",
+    "brand": "Artfood",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1148141.png",
+    "unit": "шт",
+    "category_slug": "artfood",
+    "names_by_locale": {
+      "en": "Sliced pickled jalapeños “Artfood” 340 g",
+      "el": "Χαλαπένιος τουρσί σε φέτες «Αρτφουντ» 340 γρ.",
+      "ru": "Маринованный халапеньо, нарезанный «Артфуд» 340 г",
+      "hy": "Մարինացված հալապենյո «Արտֆուդ» կտրատած ա/տ 340գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 340 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 340 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 340 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 340 }
+    }
   }
 ]
