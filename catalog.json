@@ -8348,5 +8348,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 510 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 510 }
     }
+  },
+  {
+    "id": 18759,
+    "base_name": "Կոտլետներ հավի «Աթենք» 420գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101510.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Chicken cutlets “Atenk” 420 g",
+      "el": "Κοτολέτες κοτόπουλου «Ατένκ» 420 γρ.",
+      "ru": "Куриные котлеты «Атенк» 420 г",
+      "hy": "Կոտլետներ հավի «Աթենք» 420գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 420 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 420 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 420 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 420 }
+    }
   }
 ]
