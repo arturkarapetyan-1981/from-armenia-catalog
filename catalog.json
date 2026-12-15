@@ -7611,7 +7611,7 @@
     "brand": "Artfood",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050555.png",
     "unit": "шт",
-    "category_slug": "artfood",
+    "category_slug": "cooked-canned-food",
     "names_by_locale": {
       "en": "Adjika “Artfood” 520 g",
       "el": "Ατζίκα «Αρτφουντ» 520 γρ.",
@@ -7631,7 +7631,7 @@
     "brand": "Artfood",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1084828.png",
     "unit": "шт",
-    "category_slug": "artfood",
+    "category_slug": "cooked-canned-food",
     "names_by_locale": {
       "en": "Lecho “Artfood” 460 g",
       "el": "Λέτσο «Αρτφουντ» 460 γρ.",
@@ -7651,7 +7651,7 @@
     "brand": "Artfood",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1050638.png",
     "unit": "шт",
-    "category_slug": "artfood",
+    "category_slug": "cooked-canned-food",
     "names_by_locale": {
       "en": "Akhorzhak “Artfood” 720 ml",
       "el": "Αχορζάκ «Αρτφουντ» 720 ml",
@@ -7671,7 +7671,7 @@
     "brand": "Artfood",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1053273.png",
     "unit": "шт",
-    "category_slug": "artfood",
+    "category_slug": "cooked-canned-food",
     "names_by_locale": {
       "en": "Eggplant caviar “Artfood” 360 g",
       "el": "Χαβιάρι μελιτζάνας «Αρτφουντ» 360 γρ.",
@@ -7691,7 +7691,7 @@
     "brand": "Artfood",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1039071.png",
     "unit": "шт",
-    "category_slug": "artfood",
+    "category_slug": "cooked-canned-food",
     "names_by_locale": {
       "en": "Grilled vegetables “Artfood” 960 g",
       "el": "Ψητά λαχανικά «Αρτφουντ» 960 γρ.",
@@ -7711,7 +7711,7 @@
     "brand": "Artfood",
     "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1083956.png",
     "unit": "шт",
-    "category_slug": "artfood",
+    "category_slug": "cooked-canned-food",
     "names_by_locale": {
       "en": "Imam bayildi “Artfood” 450 g",
       "el": "Ιμάμ μπαϊλντί «Αρτφουντ» 450 γρ.",
