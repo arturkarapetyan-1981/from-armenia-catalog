@@ -7904,5 +7904,329 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 690 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 690 }
     }
+  },
+  {
+    "id": 200001,
+    "base_name": "Տոմատի սոուս «Փասատա ռուստիկա» «Լայք ա Շեֆ» 510 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-passata-rustica.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Passata rustica” “Like a Chef” 510 g",
+      "el": "Σάλτσα ντομάτας «Πασάτα ρουστίκα» «Λάικ α Σεφ» 510 γρ.",
+      "ru": "Томатный соус «Пассата рустика» «Лайк э Шеф» 510 г",
+      "hy": "Տոմատի սոուս «Փասատա ռուստիկա» «Լայք ա Շեֆ» 510 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 510
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 510
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 510
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 510
+      }
+    }
+  },
+  {
+    "id": 200002,
+    "base_name": "Տոմատի սոուս «Տիմո» «Լայք ա Շեֆ» 350 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-timo.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Timo” “Like a Chef” 350 g",
+      "el": "Σάλτσα ντομάτας «Τίμο» «Λάικ α Σεφ» 350 γρ.",
+      "ru": "Томатный соус «Тимо» «Лайк э Шеф» 350 г",
+      "hy": "Տոմատի սոուս «Տիմո» «Լայք ա Շեֆ» 350 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      }
+    }
+  },
+  {
+    "id": 200003,
+    "base_name": "Տոմատի սոուս «Սացեբելի» «Լայք ա Շեֆ» 350 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-satsebeli.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Satsebeli” “Like a Chef” 350 g",
+      "el": "Σάλτσα ντομάτας «Σατσεμπέλι» «Λάικ α Σεφ» 350 γρ.",
+      "ru": "Томатный соус «Сацебели» «Лайк э Шеф» 350 г",
+      "hy": "Տոմատի սոուս «Սացեբելի» «Լայք ա Շեֆ» 350 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      }
+    }
+  },
+  {
+    "id": 200004,
+    "base_name": "Տոմատի սոուս «Սալսա» «Լայք ա Շեֆ» 350 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-salsa.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Salsa” “Like a Chef” 350 g",
+      "el": "Σάλτσα ντομάτας «Σάλσα» «Λάικ α Σεφ» 350 γρ.",
+      "ru": "Томатный соус «Сальса» «Лайк э Шеф» 350 г",
+      "hy": "Տոմատի սոուս «Սալսա» «Լայք ա Շեֆ» 350 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      }
+    }
+  },
+  {
+    "id": 200005,
+    "base_name": "Տոմատի սոուս «Օրեգանո» «Լայք ա Շեֆ» 305 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-oregano.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Oregano” “Like a Chef” 305 g",
+      "el": "Σάλτσα ντομάτας «Ορέγκανο» «Λάικ α Σεφ» 305 γρ.",
+      "ru": "Томатный соус «Орегано» «Лайк э Шеф» 305 г",
+      "hy": "Տոմատի սոուս «Օրեգանո» «Լայք ա Շեֆ» 305 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 305
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 305
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 305
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 305
+      }
+    }
+  },
+  {
+    "id": 200006,
+    "base_name": "Տոմատի սոուս «Պիցցա» «Լայք ա Շեֆ» 350 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-pizza.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Pizza” “Like a Chef” 350 g",
+      "el": "Σάλτσα ντομάτας «Πίτσα» «Λάικ α Σεφ» 350 γρ.",
+      "ru": "Томатный соус «Пицца» «Лайк э Шеф» 350 г",
+      "hy": "Տոմատի սոուս «Պիցցա» «Լայք ա Շեֆ» 350 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      }
+    }
+  },
+  {
+    "id": 200007,
+    "base_name": "Տոմատի սոուս «Կինզո» «Լայք ա Շեֆ» 350 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-kinzo.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Kinzo” “Like a Chef” 350 g",
+      "el": "Σάλτσα ντομάτας «Κίνζο» «Λάικ α Σεφ» 350 γρ.",
+      "ru": "Томатный соус «Кинзо» «Лайк э Шеф» 350 г",
+      "hy": "Տոմատի սոուս «Կինզո» «Լայք ա Շեֆ» 350 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      }
+    }
+  },
+  {
+    "id": 200008,
+    "base_name": "Տոմատի սոուս «Բազիլիկո» «Լայք ա Շեֆ» 350 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-basilico.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Basilico” “Like a Chef” 350 g",
+      "el": "Σάλτσα ντομάτας «Μπαζιλικό» «Λάικ α Σεφ» 350 γρ.",
+      "ru": "Томатный соус «Базилико» «Лайк э Шеф» 350 г",
+      "hy": "Տոմատի սոուս «Բազիլիկո» «Լայք ա Շեֆ» 350 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      }
+    }
+  },
+  {
+    "id": 200009,
+    "base_name": "Տոմատի սոուս «Արաբիատա» «Լայք ա Շեֆ» 350 գ",
+    "brand": "Like a Chef",
+    "image_path": "/assets/like-a-chef-arrabbiata.jpg",
+    "unit": "шт",
+    "category_slug": "tomato-sauces",
+    "names_by_locale": {
+      "en": "Tomato sauce “Arrabbiata” “Like a Chef” 350 g",
+      "el": "Σάλτσα ντομάτας «Αραμπιάτα» «Λάικ α Σεφ» 350 γρ.",
+      "ru": "Томатный соус «Арраббьята» «Лайк э Шеф» 350 г",
+      "hy": "Տոմատի սոուս «Արաբիատա» «Լայք ա Շեֆ» 350 գ"
+    },
+    "details_by_locale": {
+      "en": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "el": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "ru": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      },
+      "hy": {
+        "description": [],
+        "shelfLife": "",
+        "weightGrams": 350
+      }
+    }
   }
 ]
