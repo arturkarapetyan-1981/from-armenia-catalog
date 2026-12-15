@@ -8328,5 +8328,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 1000 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 1000 }
     }
+  },
+  {
+    "id": 18729,
+    "base_name": "Կոտլետներ կիևյան «Աթենք» 510գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101508.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Kyiv-style cutlets “Atenk” 510 g",
+      "el": "Κοτολέτες τύπου Κιέβου «Ατένκ» 510 γρ.",
+      "ru": "Котлеты по-киевски «Атенк» 510 г",
+      "hy": "Կոտլետներ կիևյան «Աթենք» 510գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 510 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 510 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 510 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 510 }
+    }
   }
 ]
