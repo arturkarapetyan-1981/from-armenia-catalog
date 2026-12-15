@@ -8268,5 +8268,25 @@
       "ru": { "description": [], "shelfLife": "" },
       "hy": { "description": [], "shelfLife": "" }
     }
+  },
+  {
+    "id": 18726,
+    "base_name": "Խինկալի «Աթենք» 800գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101505.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Khinkali “Atenk” 800 g",
+      "el": "Χινκάλι «Ατένκ» 800 γρ.",
+      "ru": "Хинкали «Атенк» 800 г",
+      "hy": "Խինկալի «Աթենք» 800գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 800 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 800 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 800 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 800 }
+    }
   }
 ]
