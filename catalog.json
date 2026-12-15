@@ -8368,5 +8368,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 420 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 420 }
     }
+  },
+  {
+    "id": 18728,
+    "base_name": "Կոտլետներ դասական «Աթենք» 500գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101507.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Classic cutlets “Atenk” 500 g",
+      "el": "Κλασικές κοτολέτες «Ατένκ» 500 γρ.",
+      "ru": "Котлеты классические «Атенк» 500 г",
+      "hy": "Կոտլետներ դասական «Աթենք» 500գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 500 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 500 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 500 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 500 }
+    }
   }
 ]
