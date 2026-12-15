@@ -8408,5 +8408,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 280 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 280 }
     }
+  },
+  {
+    "id": 198246,
+    "base_name": "Հավի իքիբիր «Աթենք» 450գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183518.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Chicken ikibir “Atenk” 450 g",
+      "el": "Ικιμπίρ κοτόπουλου «Ατένκ» 450 γρ.",
+      "ru": "Икибир из курицы «Атенк» 450 г",
+      "hy": "Հավի իքիբիր «Աթենք» 450գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
+    }
   }
 ]
