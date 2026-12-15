@@ -8288,5 +8288,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 800 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 800 }
     }
+  },
+  {
+    "id": 198247,
+    "base_name": "Ռավիոլի «Աթենք» 450գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183519.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Ravioli “Atenk” 450 g",
+      "el": "Ραβιόλια «Ατένκ» 450 γρ.",
+      "ru": "Равиоли «Атенк» 450 г",
+      "hy": "Ռավիոլի «Աթենք» 450գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
+    }
   }
 ]
