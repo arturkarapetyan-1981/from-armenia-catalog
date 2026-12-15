@@ -8248,5 +8248,25 @@
       "ru": { "description": [], "shelfLife": "" },
       "hy": { "description": [], "shelfLife": "" }
     }
+  },
+  {
+    "id": 51769,
+    "base_name": "Սուջուխ «Աթենք» կգ",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1057965.png",
+    "unit": "кг",
+    "category_slug": "bacon-basturma-and-sujukh",
+    "names_by_locale": {
+      "en": "Sujukh “Atenk”",
+      "el": "Σουτζούκι «Ατένκ»",
+      "ru": "Суджук «Атенк»",
+      "hy": "Սուջուխ «Աթենք» կգ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "" },
+      "el": { "description": [], "shelfLife": "" },
+      "ru": { "description": [], "shelfLife": "" },
+      "hy": { "description": [], "shelfLife": "" }
+    }
   }
 ]
