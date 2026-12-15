@@ -8448,5 +8448,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 420 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 420 }
     }
+  },
+  {
+    "id": 169516,
+    "base_name": "Նագեթներ հավի «Աթենք» դասական 240գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1163354.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Classic chicken nuggets “Atenk” 240 g",
+      "el": "Κλασικές μπουκιές κοτόπουλου «Ατένκ» 240 γρ.",
+      "ru": "Куриные наггетсы классические «Атенк» 240 г",
+      "hy": "Նագեթներ հավի «Աթենք» դասական 240գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 240 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 240 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 240 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 240 }
+    }
   }
 ]
