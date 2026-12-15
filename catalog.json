@@ -8388,5 +8388,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 500 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 500 }
     }
+  },
+  {
+    "id": 198250,
+    "base_name": "Հավի ձողիկներ «Աթենք» 280գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183522.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Chicken sticks “Atenk” 280 g",
+      "el": "Στικ κοτόπουλου «Ατένκ» 280 γρ.",
+      "ru": "Куриные палочки «Атенк» 280 г",
+      "hy": "Հավի ձողիկներ «Աթենք» 280գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 280 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 280 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 280 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 280 }
+    }
   }
 ]
