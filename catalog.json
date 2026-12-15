@@ -8428,5 +8428,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
     }
+  },
+  {
+    "id": 198248,
+    "base_name": "Նրբաբլիթ մսով «Աթենք» 420գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1183520.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Meat-filled crêpes “Atenk” 420 g",
+      "el": "Κρέπες με κρέας «Ατένκ» 420 γρ.",
+      "ru": "Блинчики с мясом «Атенк» 420 г",
+      "hy": "Նրբաբլիթ մսով «Աթենք» 420գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 420 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 420 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 420 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 420 }
+    }
   }
 ]
