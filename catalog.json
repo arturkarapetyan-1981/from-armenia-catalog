@@ -8228,5 +8228,25 @@
         "weightGrams": 350
       }
     }
+  },
+  {
+    "id": 51766,
+    "base_name": "Բաստուրմա «Աթենք» կգ",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1047825.png",
+    "unit": "кг",
+    "category_slug": "bacon-basturma-and-sujukh",
+    "names_by_locale": {
+      "en": "Basturma “Atenk”",
+      "el": "Παστουρμάς «Ατένκ»",
+      "ru": "Бастурма «Атенк»",
+      "hy": "Բաստուրմա «Աթենք» կգ"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "" },
+      "el": { "description": [], "shelfLife": "" },
+      "ru": { "description": [], "shelfLife": "" },
+      "hy": { "description": [], "shelfLife": "" }
+    }
   }
 ]
