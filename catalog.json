@@ -8468,5 +8468,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 240 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 240 }
     }
+  },
+  {
+    "id": 160863,
+    "base_name": "Նրբաբլիթ հավի կրծքամսով «Աթենք» 350գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1158489.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Crêpes with chicken breast “Atenk” 350 g",
+      "el": "Κρέπες με στήθος κοτόπουλου «Ατένκ» 350 γρ.",
+      "ru": "Блинчики с куриной грудкой «Атенк» 350 г",
+      "hy": "Նրբաբլիթ հավի կրծքամսով «Աթենք» 350գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 350 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 350 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 350 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 350 }
+    }
   }
 ]
