@@ -8308,5 +8308,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 450 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 450 }
     }
+  },
+  {
+    "id": 18724,
+    "base_name": "Պելմեններ ռուսական «Աթենք» 1000գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1101503.png",
+    "unit": "шт",
+    "category_slug": "bacon-ready-to-cook",
+    "names_by_locale": {
+      "en": "Russian-style pelmeni “Atenk” 1000 g",
+      "el": "Πελμένι ρωσικού τύπου «Ατένκ» 1000 γρ.",
+      "ru": "Пельмени русские «Атенк» 1000 г",
+      "hy": "Պելմեններ ռուսական «Աթենք» 1000գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 1000 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 1000 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 1000 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 1000 }
+    }
   }
 ]
