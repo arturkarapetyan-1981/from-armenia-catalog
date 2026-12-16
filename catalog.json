@@ -8488,5 +8488,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 350 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 350 }
     }
+  },
+  {
+    "id": 94861,
+    "base_name": "Ղավուրմա «Աթենք» բացիչով 325գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1131463.png",
+    "unit": "шт",
+    "category_slug": "cooked-canned-food",
+    "names_by_locale": {
+      "en": "Ghavurma “Atenk”, easy-open can, 325 g",
+      "el": "Καβουρμάς «Ατένκ», κονσέρβα εύκολου ανοίγματος, 325 γρ.",
+      "ru": "Кавурма «Атенк» с ключом для открывания, 325 г",
+      "hy": "Ղավուրմա «Աթենք» բացիչով 325գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 325 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 325 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 325 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 325 }
+    }
   }
 ]
