@@ -8588,5 +8588,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 325 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 325 }
     }
+  },
+  {
+    "id": 114057,
+    "base_name": "Տոլմա «Աթենք» խաղողի տերևով, բացիչով 525գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144370.png",
+    "unit": "шт",
+    "category_slug": "cooked-canned-food",
+    "names_by_locale": {
+      "en": "Dolma in grape leaves “Atenk”, easy-open can, 525 g",
+      "el": "Ντολμάς με αμπελόφυλλα «Ατένκ», κονσέρβα εύκολου ανοίγματος, 525 γρ.",
+      "ru": "Долма в виноградных листьях «Атенк» с ключом для открывания, 525 г",
+      "hy": "Տոլմա «Աթենք» խաղողի տերևով, բացիչով 525գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 525 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 525 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 525 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 525 }
+    }
   }
 ]
