@@ -8528,5 +8528,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 525 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 525 }
     }
+  },
+  {
+    "id": 4758,
+    "base_name": "Շոգեխաշած տավարի միս «Աթենք» բացիչով 525գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1102059.png",
+    "unit": "шт",
+    "category_slug": "cooked-canned-food",
+    "names_by_locale": {
+      "en": "Stewed beef “Atenk”, easy-open can, 525 g",
+      "el": "Σιγομαγειρεμένο βοδινό «Ατένκ», κονσέρβα εύκολου ανοίγματος, 525 γρ.",
+      "ru": "Тушёная говядина «Атенк» с ключом для открывания, 525 г",
+      "hy": "Շոգեխաշած տավարի միս «Աթենք» բացիչով 525գր"
+    },
+    "details_by_locale": {
+      "en": { "description": ["Sterilized canned meat in pieces."], "shelfLife": "", "weightGrams": 525 },
+      "el": { "description": ["Αποστειρωμένη κονσέρβα κρέατος σε κομμάτια."], "shelfLife": "", "weightGrams": 525 },
+      "ru": { "description": ["Стерилизованные мясные консервы кусочками."], "shelfLife": "", "weightGrams": 525 },
+      "hy": { "description": ["Մսային պահածո, կտորներով, մանրէազերծված։"], "shelfLife": "", "weightGrams": 525 }
+    }
   }
 ]
