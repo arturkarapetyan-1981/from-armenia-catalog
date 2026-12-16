@@ -8568,5 +8568,25 @@
       "ru": { "description": [], "shelfLife": "", "weightGrams": 325 },
       "hy": { "description": [], "shelfLife": "", "weightGrams": 325 }
     }
+  },
+  {
+    "id": 114061,
+    "base_name": "Հնդկահավի միս «Աթենք» իր հյութի մեջ, բացիչով 325գր",
+    "brand": "Atenk",
+    "image_path": "https://media.yerevan-city.am/api/Image/Resize/ProductPhoto/1144374.png",
+    "unit": "шт",
+    "category_slug": "cooked-canned-food",
+    "names_by_locale": {
+      "en": "Turkey in its own juices “Atenk”, easy-open can, 325 g",
+      "el": "Γαλοπούλα στον φυσικό της χυμό «Ατένκ», κονσέρβα εύκολου ανοίγματος, 325 γρ.",
+      "ru": "Индейка в собственном соку «Атенк» с ключом для открывания, 325 г",
+      "hy": "Հնդկահավի միս «Աթենք» իր հյութի մեջ, բացիչով 325գր"
+    },
+    "details_by_locale": {
+      "en": { "description": [], "shelfLife": "", "weightGrams": 325 },
+      "el": { "description": [], "shelfLife": "", "weightGrams": 325 },
+      "ru": { "description": [], "shelfLife": "", "weightGrams": 325 },
+      "hy": { "description": [], "shelfLife": "", "weightGrams": 325 }
+    }
   }
 ]
